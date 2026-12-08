@@ -1,0 +1,23 @@
+# Frontend
+node_modules/
+dist/
+
+# Backend
+.venv/
+__pycache__/
+*.pyc
+*.db
+
+# Variables de entorno (claves y configuración privada)
+.env
+.env.local
+
+# Vercel (se crea solo si usas su programa de terminal)
+.vercel/
+
+# Configuración de mi editor
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
